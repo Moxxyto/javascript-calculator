@@ -1,16 +1,14 @@
-# Calculator App
+# JavaScript Calculator
 
 Simple calculator built with HTML, CSS and JavaScript.
 
 ## Features
-- Basic operations
-- Clean interface
-- Responsive design
+- Addition
+- Subtraction
+- Multiplication
+- Division
 
 ## Technologies
 - HTML
 - CSS
 - JavaScript
-
-## Author
-Moiseudy Ferreras Reyes
